@@ -1,8 +1,8 @@
 Self.TV is a YouTube clone - a social media application where users can create their own channel and upload their own videos that can be viewed, liked/disliked, commented and shared by other users. Users can subscribe to channels they enjoy.
 
-1. Hosting on Heroku (0.5 days)
+## 1. Hosting on Heroku (0.5 days)
 
-2. Splash/User Authentication (2 days)
+## 2. Splash/User Authentication (2 days)
     * Landing page where the most popular videos will appear in a video feed (video feed to come later).
     * A logged in user will have the videos from channels they are subscribed to appear in their video feed, as well.
     * Users cannot comment/like/dislike videos and create channel/upload/delete their own videos if they are not logged in/have an account.
@@ -11,18 +11,18 @@ Self.TV is a YouTube clone - a social media application where users can create t
     * Users can use a demo login to try features in site.
     * If invalid credentials are provided when logging in/signing up, the appropriate error messages will be displayed. These error messages will be cleared upon navigation away from form page.
 
-3. Channel Creation/Upload Videos/Delete Videos (2 days)
+## 3. Channel Creation/Upload Videos/Delete Videos (2 days)
    * Logged in users to create their own channel, upload/delete videos
    * Logged in users can update their profile
    * Logged in users will have an option to manage/view their subscriptions 
 
-4. Subscribe and Video Feed (2 days)
+## 4. Subscribe and Video Feed (2 days)
    * Logged in users can subscribe to other channels at the click of a button
    * Videos a logged in user is subscribed to will appear in a video feed on landing page.
    * Logged in users can view other users profiles and their subscriptions. 
 
-5. Likes/Dislikes & Comments (1 day)
+## 5. Likes/Dislikes & Comments (1 day)
 
-6. Search (2 days)
+## 6. Search (2 days)
 
-7. Production README (0.5 days)
+## 7. Production README (0.5 days)
