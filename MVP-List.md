@@ -10,4 +10,6 @@ Self.TV is a YouTube clone - a social media application where users can create t
 
 5. Likes/Dislikes & Comments (1 day)
 
-6. Search (2 days) 
+6. Search (2 days)
+
+7. Production README (0.5 days)
