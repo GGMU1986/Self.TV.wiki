@@ -9,8 +9,7 @@ Self.TV is a YouTube clone - a social media application where users can create t
     * Only the uploader of a video can delete that video.
     * Users can view videos/comments and individual user profiles without being logged in. 
     * Users can use a demo login to try features in site.
-    * If invalid credentials are provided when logging in/signing up, the appropriate error messages will be displayed. These error messages  
-      will be cleared upon navigation away from form page.
+    * If invalid credentials are provided when logging in/signing up, the appropriate error messages will be displayed. These error messages will be cleared upon navigation away from form page.
 
 3. Channel Creation/Upload Videos/Delete Videos (2 days)
    * Logged in users to create their own channel, upload/delete videos
