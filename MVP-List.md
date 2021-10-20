@@ -16,13 +16,17 @@ Self.TV is a YouTube clone - a social media application where users can create t
    * Logged in users can update their profile
    * Logged in users will have an option to manage/view their subscriptions 
 
-## 4. Subscribe and Video Feed (2 days)
+## 4. Subscribe and Video Feed (3 days)
    * Logged in users can subscribe to other channels at the click of a button
-   * Videos a logged in user is subscribed to will appear in a video feed on landing page.
+   * Videos from a logged in user's subscribed channels will appear in a video feed on landing page.
    * Logged in users can view other users profiles and their subscriptions. 
 
 ## 5. Likes/Dislikes & Comments (1 day)
+   * A logged in user can dislike/like/comment on their own and other user's videos.
+   * Logged out users will be redirected to log in/sign up page when attempting to like/dislike/comment on videos. 
 
-## 6. Search (2 days)
+## 6. Search (1 days)
+   * Users can search for videos by name or by related words/phrases
+   * Users can copy the link of a video for sharing.  
 
 ## 7. Production README (0.5 days)
