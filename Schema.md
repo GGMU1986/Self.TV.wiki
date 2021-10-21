@@ -107,12 +107,12 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `liker_id`   | integer   | not null, indexed, foreign_key |
+| `disliker_id`| integer   | not null, indexed, foreign_key |
 | `video_id`   | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* index on `liker_id`
-* `liker_id` references `users`
+* index on `disliker_id`
+* `disliker_id` references `users`
 * index on `video_id`
 * `video_id` references `videos`
