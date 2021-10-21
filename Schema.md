@@ -34,3 +34,84 @@
 * `uploader_id` references `users`
 * index on `channel_id`
 * `channel_id` references `channels`
+
+### `channels`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `name`       | string    | not null, indexed, limit: 20   |
+| `about`      | text      | not null, limit: 1000          |
+| `creator_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `creator_id`
+* `creator_id` references `users`
+
+### subscriptions
+
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `subscriber_ id` | integer   | not null, indexed, foreign_key |
+| `channel_id`     | integer   | not null, foreign_key          |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+
+* index on `subscriber_id`
+* `subscriber_id` references `users`
+* index on `channel_id`
+* `channel_id` references `channels`
+
+### comments
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `body`              | text      | not null, limit: 10000         |
+| `user_id`           | integer   | not null, indexed, foreign_key |
+| `video_id`          | integer   | not null, indexed, foreign_key |
+| `parent_comment_id` | integer   | indexed, foreign_key           |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+* index on `commenter_id`
+* `commenter_id` references `users`
+* index on `video_id`
+* `video_id` references `videos`
+* index on `parent_comment_id`
+* `parent_comment_id` references `comments`
+
+### `likes`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `liker_id`   | integer   | not null, indexed, foreign_key |
+| `video_id`   | integer   | not null, indexed, foreign_key |
+| `comment_id` | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `liker_id`
+* `liker_id` references `users`
+* index on `video_id`
+* `video_id` references `videos`
+* index on `comment_id`
+* `comment_id` references `comments`
+
+### `dislikes`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `liker_id`   | integer   | not null, indexed, foreign_key |
+| `video_id`   | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* index on `liker_id`
+* `liker_id` references `users`
+* index on `video_id`
+* `video_id` references `videos`
