@@ -55,7 +55,7 @@
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
 | `subscriber_ id` | integer   | not null, indexed, foreign_key |
-| `channel_id`     | integer   | not null, foreign_key          |
+| `channel_id`     | integer   | not null, indexed, foreign_key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
