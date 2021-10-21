@@ -16,6 +16,8 @@
 * indexed on `email, unique: true`
 * indexed on `session_token, unique: true`
 
+// Index on foreign keys and columns that you will frequently search by
+
 ### `videos`
 
 | column name   | data type | details                        |
