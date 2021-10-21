@@ -37,15 +37,16 @@
 
 ### `channels`
 
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `name`       | string    | not null, indexed, limit: 20   |
-| `about`      | text      | not null, limit: 1000          |
-| `creator_id` | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name  | data type | details                                |
+|--------------|-----------|----------------------------------------|
+| `id`         | integer   | not null, primary key                  |
+| `name`       | string    | not null, indexed, unique, limit: 20   |
+| `about`      | text      | not null, limit: 1000                  |
+| `creator_id` | integer   | not null, indexed, foreign key         |
+| `created_at` | datetime  | not null                               |
+| `updated_at` | datetime  | not null                               |
 
+* index on `name, unique: true`
 * index on `creator_id`
 * `creator_id` references `users`
 
@@ -70,7 +71,7 @@
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `body`              | text      | not null, limit: 10000         |
-| `user_id`           | integer   | not null, indexed, foreign_key |
+| `commenter_id`      | integer   | not null, indexed, foreign_key |
 | `video_id`          | integer   | not null, indexed, foreign_key |
 | `parent_comment_id` | integer   | indexed, foreign_key           |
 | `created_at`        | datetime  | not null                       |
