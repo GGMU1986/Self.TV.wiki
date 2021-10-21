@@ -50,7 +50,7 @@
 * index on `creator_id`
 * `creator_id` references `users`
 
-### subscriptions
+### `subscriptions`
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
@@ -65,7 +65,7 @@
 * index on `channel_id`
 * `channel_id` references `channels`
 
-### comments
+### `comments`
 
 | column name         | data type | details                        |
 |---------------------|-----------|--------------------------------|
