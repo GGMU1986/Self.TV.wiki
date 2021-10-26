@@ -28,5 +28,6 @@
      * `DescriptionComponent`
      * `CommentForm`
      * `CommentsIndex`
+     * `RelatedVideosSideNav` 
 
   
