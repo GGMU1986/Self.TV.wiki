@@ -46,10 +46,6 @@
      }
   }
  },
- ui: {
-    loading: true/false,
-    modal: true/false
- },
  errors: {
      login: ["Incorrect username/password combination"],
      uploadForm: ["Video title cannot be blank"]
