@@ -3,7 +3,7 @@
 ## API Endpoints
 ### `users`
 
-  * `GET /api/users` - returns the user information of channels, videos uploaded, channels subscriptions
+  * `GET /api/users` - returns the user information of channels, videos uploaded, channel subscriptions
   * `POST /api/users` - sign up
  
 ### `session`
