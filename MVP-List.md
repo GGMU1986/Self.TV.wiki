@@ -5,6 +5,7 @@
 
 ### 2. Splash/User Authentication (2 days)
    * Landing page where the most popular videos will appear in a video feed.
+   * Header, with Search Bar and SideNav
    * A logged in user will have the videos from channels they are subscribed to appear in their video feed, as well.
    * Users cannot comment/like/dislike videos and create channel/upload/delete their own videos if they are not logged in/have an account.
    * Only the uploader of a video can delete that video.
@@ -14,14 +15,14 @@
    * If invalid credentials are provided when logging in/signing up, the appropriate error messages will be displayed. These error messages will be cleared upon navigation away from form page.
     
 
-### 3. Channel Creation/Upload Videos/Delete Videos (3 days)
+### 3. User Profile/Channel Creation/Upload Videos/Delete Videos (3 days)
    * Logged in users can create their own channel(s) and upload/delete their own videos.
    * Logged in users can create/update their own profile.
    * Logged in users will have an option to manage/view their subscriptions. 
 
-### 4. Subscribe and Video Feed (2 days)
+### 4. Subscribe and Video Show (2 days)
    * Logged in users can subscribe to other channels at the click of a button.
-   * Videos from a logged in user's subscribed channels will appear in a video feed on landing page.
+   * Clicking on a video will bring you to that video's show page, with associated comments and related videos
    * Logged in users can view other users profiles and their subscriptions. 
 
 ### 5. Likes/Dislikes & Comments (1 day)
