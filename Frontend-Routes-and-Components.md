@@ -14,7 +14,7 @@
      * `UploadedVideosIndex`
         * `UploadedVideosItem`
      * `PlaylistsIndex`
-        * `PlaylistIndexItems`
+        * `PlaylistsIndexItems`
      * `ChannelsIndex`
         * `ChannelIndexItem`
      * `About`
