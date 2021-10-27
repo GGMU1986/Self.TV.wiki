@@ -18,6 +18,7 @@
     description: "Guy tries to jump over 5 chairs",
     uploader_id: 2,
     channel_id: 7,
+    commentIds: [1, 2, 3]
   },
   3: {
     id: 3,
@@ -26,12 +27,14 @@
     description: "Soccer goal from 25 yards out!",
     uploader_id: 5,
     channel_id: 3,
+    commentIds: [1, 2, 3]
   }
  },
  users: {
    22: {
      id: 22,
      username: "Single_source_of_Truth"
+     channelIds: [1, 2]
    },
    3: {
      id: 3,
