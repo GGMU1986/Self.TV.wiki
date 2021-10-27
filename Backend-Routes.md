@@ -14,9 +14,11 @@
 ### `videos`
   * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
   * `GET /api/videos/:video_id` - returns video, associated comments, likes, dislikes
-  * `POST /api/videos/:video_id/comments/new` - creates a new comment on current video
-  * `PATCH /api/videos/:video_id/comments/:commentId` - edits a comment on current video`
-  * `DELETE /api/videos/:video_id/comments/:commentId` - deletes a comment on current video
+  
+### `comments`
+  * `POST /api/comments/new` - creates a new comment on current video
+  * `PATCH /api/comments/:comment_id` - edits a comment on current video`
+  * `DELETE /api/comments/:comment_id` - deletes a comment on current video
 
 ### `channels`
   * `GET /api/channel/:channel_id` - returns channel, associated videos, and channel information
