@@ -12,7 +12,7 @@
   * `Profile Component`     
      * `Home`
      * `UploadedVideosIndex`
-        * `UploadedVideoItem`
+        * `UploadedVideosItem`
      * `PlaylistsIndex`
         * `PlaylistIndexItems`
      * `ChannelsIndex`
