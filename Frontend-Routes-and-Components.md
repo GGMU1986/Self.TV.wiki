@@ -1,7 +1,7 @@
 * `/`
   * `Splash`
-      * `HeaderComponent`
-      * `SideNavComponent`
+      * `Header`
+      * `SideNav`
       * `VideoIndex`
          * `VideoIndexItem`
 * `/login`
@@ -9,7 +9,7 @@
 * `/signup`
   * `SessionForm`
 * `/users/:userId`
-  * `Profile Component`     
+  * `Profile`     
      * `Home`
      * `UploadedVideosIndex`
         * `UploadedVideosItem`
@@ -19,13 +19,11 @@
         * `ChannelIndexItem`
      * `About`
 * `/channels/:channelId`
-   * `ChannelProfileComponent`
+   * `ChannelProfile`
 * `/uploadvideo/new`
    * `VideoBrowser`
 * `/videos/:videoId`
    * `VideoShow`
-     * `VideoTitleComponent`
-     * `DescriptionComponent`
      * `CommentForm`
      * `CommentsIndex`
      * `RelatedVideosSideNav` 
