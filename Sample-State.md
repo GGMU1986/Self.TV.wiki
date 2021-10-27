@@ -9,6 +9,7 @@
     description: "Sennacy acting like a fool again!",
     uploader_id: 7,
     channel_id: 2
+    commentIds: [1, 2, 3]
   },
   2: {
     id: 2,
@@ -42,7 +43,8 @@
         id: 1,
         name: "GeorgeTV",
         about: "Follow my journey through 3.5 months of Coding Bootcamp life. No Stack to Full Stack!"
-        creator_id: 1,
+        creator_id: 1
+        uploadedVideos: [1, 2, 3]
      }
   }
  },
