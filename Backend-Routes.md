@@ -13,8 +13,8 @@
 
 ### `videos`
   * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
-  * `GET /api/videos/:id` - returns video, associated comments, likes, dislikes
-  * `POST /api/videos/:id/comments/new` - creates a new comment on current video
+  * `GET /api/videos/:videoId` - returns video, associated comments, likes, dislikes
+  * `POST /api/videos/:videoId/comments/new` - creates a new comment on current video
   * `PATCH /api/videos/:videoId/comments/:commentId` - edits a comment on current video`
   * `DELETE /api/videos/:videoId/comments/:commentId` - deletes a comment on current video
 
