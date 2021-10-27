@@ -3,7 +3,7 @@
 
 ### 1. Hosting on Heroku (0.5 days)
 
-### 2. Splash/User Authentication
+### 2. Splash/User Authentication (2 days)
    * Landing page where the most popular videos will appear in a video feed.
    * A logged in user will have the videos from channels they are subscribed to appear in their video feed, as well.
    * Users cannot comment/like/dislike videos and create channel/upload/delete their own videos if they are not logged in/have an account.
