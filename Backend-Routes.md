@@ -13,16 +13,16 @@
 
 ### `videos`
   * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
-  * `GET /api/videos/:videoId` - returns video, associated comments, likes, dislikes
-  * `POST /api/videos/:videoId/comments/new` - creates a new comment on current video
-  * `PATCH /api/videos/:videoId/comments/:commentId` - edits a comment on current video`
-  * `DELETE /api/videos/:videoId/comments/:commentId` - deletes a comment on current video
+  * `GET /api/videos/:video_id` - returns video, associated comments, likes, dislikes
+  * `POST /api/videos/:video_id/comments/new` - creates a new comment on current video
+  * `PATCH /api/videos/:video_id/comments/:commentId` - edits a comment on current video`
+  * `DELETE /api/videos/:video_id/comments/:commentId` - deletes a comment on current video
 
 ### `channels`
-  * `GET /api/channel/:channelId` - returns channel, associated videos, and channel information
+  * `GET /api/channel/:channel_id` - returns channel, associated videos, and channel information
   * `POST /api/channels` - creates new channel
-  * `PATCH /api/channels/:channelId` - edits channel 
-  * `DELETE /api/channels/:channelId` - deletes channel 
+  * `PATCH /api/channels/:channel_id` - edits channel 
+  * `DELETE /api/channels/:channel_id` - deletes channel 
 
 ### `likes`
   * `POST /api/likes` - like a video
