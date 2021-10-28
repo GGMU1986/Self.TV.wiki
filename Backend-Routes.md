@@ -17,7 +17,7 @@
   
 ### `comments`
   * `POST /api/comments/new` - creates a new comment on current video
-  * `PATCH /api/comments/:comment_id` - edits a comment on current video`
+  * `PATCH /api/comments/:comment_id` - edits a comment on current video
   * `DELETE /api/comments/:comment_id` - deletes a comment on current video
 
 ### `channels`
