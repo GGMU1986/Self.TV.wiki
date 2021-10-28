@@ -13,7 +13,7 @@
 
 ### `videos`
   * `GET /api/videos` - returns relevant videos (filtered by `data`/`params`)
-  * `GET /api/videos/:video_id` - returns video, associated comments, likes, dislikes
+  * `GET /api/videos/:video_id` - returns video, associated comments, likes, related videos
   
 ### `comments`
   * `POST /api/comments/new` - creates a new comment on current video
