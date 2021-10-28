@@ -28,4 +28,4 @@
 
 ### `likes`
   * `POST /api/likes` - like a video
-  * `DELETE /api/likes/:likeId` - unlike a video
+  * `DELETE /api/likes/:like_id` - unlike a video
