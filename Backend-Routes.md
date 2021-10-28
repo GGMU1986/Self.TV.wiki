@@ -29,7 +29,3 @@
 ### `likes`
   * `POST /api/likes` - like a video
   * `DELETE /api/likes/:likeId` - unlike a video
-
-### `dislikes`
-  * `POST /api/dislikes` - dislike a video
-  * `DELETE /api/dislikes/:dislikeId` - remove dislike from video
