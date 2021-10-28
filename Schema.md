@@ -93,6 +93,7 @@
 | `liker_id`   | integer   | not null, indexed, foreign_key |
 | `video_id`   | integer   | not null, indexed, foreign_key |
 | `comment_id` | integer   | not null, indexed, foreign_key |
+| `dislikes`   | boolean   | not null, default: false       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
@@ -103,17 +104,3 @@
 * index on `comment_id`
 * `comment_id` references `comments`
 
-### `dislikes`
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `disliker_id`| integer   | not null, indexed, foreign_key |
-| `video_id`   | integer   | not null, indexed, foreign_key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-* index on `disliker_id`
-* `disliker_id` references `users`
-* index on `video_id`
-* `video_id` references `videos`
