@@ -91,7 +91,7 @@
 | `liker_id`   | integer   | not null, indexed, foreign_key |
 | `video_id`   | integer   | not null, indexed, foreign_key |
 | `comment_id` | integer   | not null, indexed, foreign_key |
-| `dislikes`   | boolean   | not null, default: false       |
+| `dislike`    | boolean   | not null, default: false       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
