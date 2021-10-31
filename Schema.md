@@ -29,6 +29,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+* index on `title`
 * index on `uploader_id`
 * `uploader_id` references `users`
 * index on `channel_id`
