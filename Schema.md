@@ -41,7 +41,7 @@
 |--------------|-----------|----------------------------------------|
 | `id`         | integer   | not null, primary key                  |
 | `name`       | string    | not null, indexed, unique, limit: 20   |
-| `about`      | text      | not null, limit: 1000                  |
+| `about`      | text      | limit: 1000                  |
 | `creator_id` | integer   | not null, indexed, foreign key         |
 | `created_at` | datetime  | not null                               |
 | `updated_at` | datetime  | not null                               |
