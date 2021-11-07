@@ -22,7 +22,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null, indexed, limit: 70   |
-| `duration`    | float     | not null                       |
+| `views`       | integer   |                                |
 | `description` | text      | not null, limit: 1000          |
 | `uploader_id` | integer   | not null, indexed, foreign key |
 | `channel_id`  | integer   | not null, indexed, foreign key |
